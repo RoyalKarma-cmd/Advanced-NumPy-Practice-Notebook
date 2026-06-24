@@ -75,3 +75,4 @@ After completing this notebook, I learned:
 * Python
 * NumPy
 * Jupyter Notebook
+
